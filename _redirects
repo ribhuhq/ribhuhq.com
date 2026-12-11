@@ -1,0 +1,5 @@
+# Cloudflare Pages redirects. www -> apex is handled by a Cloudflare redirect rule
+# (Pages _redirects cannot match on hostname). Keep path-level redirects here.
+/home      /                 301
+/about     /how-we-work.html 301
+/m365      /m365.html        301

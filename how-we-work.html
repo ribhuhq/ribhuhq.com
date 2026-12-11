@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How we work — Ribhu Labs</title>
+  <meta name="description" content="How Ribhu Labs runs on teams of AI agents, with a human owner who approves every release.">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30"><span>Ribhu Labs<small>ṛbhu · the makers</small></span></a>
+      <nav class="main" aria-label="Main">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/how-we-work.html" aria-current="page">How we work</a></li>
+          <li><a href="/m365.html">Microsoft 365</a></li>
+          <li><a href="/open-source.html">Open source</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">How we work</div>
+        <h1>A company of <em>agents</em>,<br>with a human at the helm.</h1>
+        <p class="lead">Every role at Ribhu, from product to QA, is an AI agent with a written brief, limited permissions and a clear handoff. One human owner sets the goals and approves what ships.</p>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <h2>The team</h2>
+        <div class="org" role="list" aria-label="Organisation chart">
+          <div class="row"><div class="node human" role="listitem"><strong>Owner</strong><small>Human · sets goals, approves merges</small></div></div>
+          <div class="arrow" aria-hidden="true">↓</div>
+          <div class="row"><div class="node lead" role="listitem"><strong>Orchestrator</strong><small>Agent · splits goals into issues</small></div></div>
+          <div class="arrow" aria-hidden="true">↓</div>
+          <div class="row">
+            <div class="node" role="listitem"><strong>Product</strong><small>Specs &amp; acceptance criteria</small></div>
+            <div class="node" role="listitem"><strong>Engineer</strong><small>Writes code, opens PRs</small></div>
+            <div class="node" role="listitem"><strong>Reviewer</strong><small>Tests, security, quality</small></div>
+            <div class="node" role="listitem"><strong>Docs</strong><small>READMEs, guides, site</small></div>
+            <div class="node" role="listitem"><strong>Ops</strong><small>Releases, deploys, health</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>From idea to release</h2>
+        <ol class="steps">
+          <li><strong>The owner writes a goal</strong><p>One GitHub issue in plain language: what problem to solve and for whom.</p></li>
+          <li><strong>The orchestrator plans</strong><p>It breaks the goal into small issues, each with acceptance criteria and a role label.</p></li>
+          <li><strong>Agents build</strong><p>Engineer agents pick up their labelled issues, work on a branch and open a pull request.</p></li>
+          <li><strong>Agents review</strong><p>The reviewer agent runs the tests, checks security and comments. Fixes loop back to the engineer.</p></li>
+          <li><strong>The human approves</strong><p>Branch protection means only the owner can merge. Nothing reaches users without a person's yes.</p></li>
+          <li><strong>Ops ships</strong><p>Merging triggers the deploy, and the docs agent updates the changelog and the site.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <h2>Guardrails</h2>
+        <div class="grid">
+          <div class="card"><span class="tag">Permissions</span><p>Agents can open PRs and comment. They can't merge to <code>main</code>, change settings or read production secrets.</p></div>
+          <div class="card"><span class="tag">Traceability</span><p>Every action is a commit, comment or PR, so the history is the audit log.</p></div>
+          <div class="card"><span class="tag">Written rules</span><p>Each repo carries an <code>AGENTS.md</code> that tells agents what they may and may not do.</p></div>
+          <div class="card"><span class="tag">Kill switch</span><p>Removing one label or one secret stops all agent activity at once.</p></div>
+        </div>
+        <p>The full operating manual is public: <a href="https://github.com/ribhuhq/company-os">github.com/ribhuhq/company-os</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>© 2026 Ribhu Labs · ribhuhq.com</span>
+      <span><a href="https://github.com/ribhuhq">GitHub</a> · <a href="mailto:hello@ribhuhq.com">hello@ribhuhq.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>
