@@ -40,3 +40,5 @@ Date: 11 Dec 2026
 
 \- Gmail can hide mail you send to yourself, so test from another account
 
+
+- Branch protection must be enforced for admins too, or the owner can bypass it
